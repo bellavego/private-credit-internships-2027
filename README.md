@@ -2,7 +2,7 @@
 
 Internships in private credit, direct lending, credit research, ratings and leveraged finance in the US, for summer 2027 (class of 2028) and summer 2028 (class of 2029). The level column gives the summer. A few are for MBA or graduate students and say so in the title.
 
-**29 jobs free to open, no account needed.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-search).
+**29 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-search).
 
 **A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-account).
 
