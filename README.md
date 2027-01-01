@@ -2,7 +2,7 @@
 
 Internships in private credit, direct lending, credit research, ratings and leveraged finance in the US, for summer 2027 (class of 2028) and summer 2028 (class of 2029).
 
-**30 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-search).
+**31 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -21,7 +21,7 @@ Internships in private credit, direct lending, credit research, ratings and leve
 - **Jan 22** · [Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer…](https://www.bellavego.com/jobs/bmo-capital-markets-corporate-banking-us-diversified-corporate-leveraged-banking-analyst-s-049f68c?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-closing) · BMO Capital Markets · New York, NY · $105K yearly rate · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.closing-more)
 - **Jan 31** · [2027 Global Investments Credit Research Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-credit-research-intern-fe8a8bd?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-closing) · Aflac · New York, NY · $39K-$73K yearly rate
 
-Jump to: [Private credit and lending (8)](#private-credit-and-lending-8) · [Credit research and ratings (11)](#credit-research-and-ratings-11) · [Debt and leveraged finance at banks (11)](#debt-and-leveraged-finance-at-banks-11)
+Jump to: [Private credit and lending (9)](#private-credit-and-lending-9) · [Credit research and ratings (11)](#credit-research-and-ratings-11) · [Debt and leveraged finance at banks (11)](#debt-and-leveraged-finance-at-banks-11)
 
 **Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships)
 
@@ -29,7 +29,7 @@ Jump to: [Private credit and lending (8)](#private-credit-and-lending-8) · [Cre
 
 The level column gives the summer. A few are for MBA or graduate students and say so in the title.
 
-## Private credit and lending (8)
+## Private credit and lending (9)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -37,6 +37,7 @@ The level column gives the summer. A few are for MBA or graduate students and sa
 | [Waterfall Asset Management](https://www.bellavego.com/firms/waterfall-asset-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [Summer Analyst (Undergraduate)](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-undergraduate-096d3f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | New York, NY | Internship |  | Dec 23 | [Apply](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-undergraduate-096d3f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | [Waterfall Asset Management](https://www.bellavego.com/firms/waterfall-asset-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [Summer Analyst MBA](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-mba-e3a65f7?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | New York, NY | Internship |  | Dec 23 | [Apply](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-mba-e3a65f7?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | Audax Private Debt | [Summer Analyst, Private Debt (2028)](https://www.bellavego.com/jobs/audax-private-debt-summer-analyst-private-debt-2028-de6ad1e?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | New York, NY | Summer 2028 | $110K | Dec 15 | [Apply](https://www.bellavego.com/jobs/audax-private-debt-summer-analyst-private-debt-2028-de6ad1e?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
+| Star Mountain Capital | [Intern, Portfolio Reporting](https://www.bellavego.com/jobs/star-mountain-capital-intern-portfolio-reporting-6b76d45?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | Tampa, FL +1 | Internship |  | Dec 15 | [Apply](https://www.bellavego.com/jobs/star-mountain-capital-intern-portfolio-reporting-6b76d45?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | BlueHub Capital | [Lending Intern](https://www.bellavego.com/jobs/bluehub-capital-lending-intern-383c306?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | Boston, MA | Internship | $58K-$62K | Dec 11 | [Apply](https://www.bellavego.com/jobs/bluehub-capital-lending-intern-383c306?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | [Atlas SP Partners](https://www.bellavego.com/firms/atlas-sp-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [Summer 2028 ASPire Origination Internship](https://www.bellavego.com/jobs/atlas-sp-partners-summer-2028-aspire-origination-internship-6d790f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | New York, NY | Summer 2028 | $100K-$110K | Nov 30 | [Apply](https://www.bellavego.com/jobs/atlas-sp-partners-summer-2028-aspire-origination-internship-6d790f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | [Bain Capital](https://www.bellavego.com/firms/bain-capital/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [2028 Credit Summer Analyst](https://www.bellavego.com/jobs/bain-capital-2028-credit-summer-analyst-314582f?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | Boston, MA | Summer 2028 | $109K | Nov 24 | [Apply](https://www.bellavego.com/jobs/bain-capital-2028-credit-summer-analyst-314582f?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
@@ -76,7 +77,7 @@ The level column gives the summer. A few are for MBA or graduate students and sa
 
 ## This list in numbers
 
-**30 open postings from 21 employers on our board**.
+**31 open postings from 22 employers on our board**.
 
 **Employers with the most open roles:** KBRA (5), BMO Capital Markets (2), Bain Capital (2), PJT Partners (2), Waterfall Asset Management (2), William Blair (2). 25 postings state pay and 6 state a closing date.
 
