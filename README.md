@@ -25,15 +25,9 @@ Jump to: [Private credit and lending (8)](#private-credit-and-lending-8) · [Cre
 
 **Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships)
 
-The level column gives the summer. A few are for MBA or graduate students and say so in the title.
-
-**29 open postings from 20 employers on our board**.
-
-**Employers with the most open roles:** KBRA (5), BMO Capital Markets (2), Bain Capital (2), PJT Partners (2), Waterfall Asset Management (2), William Blair (2). 24 postings state pay and 6 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+The level column gives the summer. A few are for MBA or graduate students and say so in the title.
 
 ## Private credit and lending (8)
 
@@ -78,6 +72,14 @@ The level column gives the summer. A few are for MBA or graduate students and sa
 | [William Blair](https://www.bellavego.com/firms/william-blair/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [2028 Investment Banking Summer Analyst, Leveraged Finance](https://www.bellavego.com/jobs/william-blair-2028-investment-banking-summer-analyst-leveraged-finance-f87e406?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) · **closes Jan 3** | Chicago, IL | Summer 2028 | $110K | Nov 30 | [Apply](https://www.bellavego.com/jobs/william-blair-2028-investment-banking-summer-analyst-leveraged-finance-f87e406?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase/2027-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [2027 Latin American Debt Capital Markets Analyst Internship - Emerging Talent Summer Experience Program](https://www.bellavego.com/jobs/jpmorgan-chase-2027-latin-american-debt-capital-markets-analyst-internship-emerging-t-8ce6bd3?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | New York, NY | Summer 2027 |  | Nov 27 | [Apply](https://www.bellavego.com/jobs/jpmorgan-chase-2027-latin-american-debt-capital-markets-analyst-internship-emerging-t-8ce6bd3?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
 | [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.firm) | [2028 Summer Financial Analyst - Capital Solutions (Class of 2029) - New York Private Debt Advisory](https://www.bellavego.com/jobs/houlihan-lokey-2028-summer-financial-analyst-capital-solutions-class-of-2029-new-york-8e822dd?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.role) | New York, NY | Summer 2028 | $110K | Nov 23 | [Apply](https://www.bellavego.com/jobs/houlihan-lokey-2028-summer-financial-analyst-capital-solutions-class-of-2029-new-york-8e822dd?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.apply) |
+
+## This list in numbers
+
+**29 open postings from 20 employers on our board**.
+
+**Employers with the most open roles:** KBRA (5), BMO Capital Markets (2), Bain Capital (2), PJT Partners (2), Waterfall Asset Management (2), William Blair (2). 24 postings state pay and 6 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
