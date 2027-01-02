@@ -1,8 +1,10 @@
 # Private Credit Internships and Credit Internships, Summer 2027 and 2028
 
+**As of January 2, 2027, 32 private credit and credit internships, mainly for summer 2027 and 2028, are open and free to read here, at 23 employers, including KBRA (5), Bain Capital (2), BMO Capital Markets (2), PJT Partners (2) and Waterfall Asset Management (2).** The next closing date is January 3, 2027, at William Blair.
+
 Internships in private credit, direct lending, credit research, ratings and leveraged finance in the US, for summer 2027 (class of 2028) and summer 2028 (class of 2029).
 
-**32 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-search).
+Updated once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -99,7 +101,7 @@ The level column gives the summer. A few are for MBA or graduate students and sa
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-internships-2027&utm_content=private-credit-internships-2027.trial). Free with a Google account, no card.
 
 ## Related lists
 
